@@ -2,7 +2,7 @@
 * Service Discovery (to identify microservice instances)
 * Naming Server
 * Service Registry
-* 
+* Eureka
 * Centralized Configuration and Config Server
 * API Gateways
 * Centralized Logging
@@ -20,6 +20,7 @@
   * Rate Limiting
 * **In the API Gateway, all above all the common features**.
 * Popular API Gateway implementation is Zuul API Gateway Zuul API Gateway
+* Depending on the load,The number of instances of a micro service changes over time.
 
 
 
