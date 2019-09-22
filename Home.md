@@ -26,3 +26,4 @@
 
 ### References:
 https://www.springboottutorial.com/introduction-to-auto-scaling-or-dynamic-scaling-in-cloud
+https://courses.in28minutes.com/p/deploy-spring-microservices-to-aws
