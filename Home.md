@@ -1,1 +1,27 @@
-Welcome to the MicroServices wiki!
+### Micro Services Terminology
+* Service Discovery (to identify microservice instances)
+* Naming Server
+* Service Registry
+* 
+* Centralized Configuration and Config Server
+* API Gateways
+* Centralized Logging
+* Auto Scaling
+* Fault Tolerance
+### Different Layers
+* Web layer
+* Business layer
+* Data layer.
+### Common features to above three layers:
+  * Logging
+  * Security
+  * Performance
+  * Auditing
+  * Rate Limiting
+* **In the API Gateway, all above all the common features**.
+* Popular API Gateway implementation is Zuul API Gateway Zuul API Gateway
+
+
+
+### References:
+
