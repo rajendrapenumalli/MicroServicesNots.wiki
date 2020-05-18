@@ -23,6 +23,8 @@
 * Depending on the load,The number of instances of a micro service changes over time.
 
 
+### Sample Application
+* https://github.com/dotnet-architecture/eShopOnContainers
 
 ### References:
 https://www.springboottutorial.com/introduction-to-auto-scaling-or-dynamic-scaling-in-cloud
