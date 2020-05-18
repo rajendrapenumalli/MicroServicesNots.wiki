@@ -9,3 +9,4 @@
 
 ### References: 
 * https://www.pluralsight.com/courses/microservices-fundamentals
+* https://techbeacon.com/app-dev-testing/integration-tests-dont-cut-it-microservices-heres-what-does
