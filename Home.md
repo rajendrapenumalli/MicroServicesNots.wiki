@@ -27,5 +27,6 @@
 * https://github.com/dotnet-architecture/eShopOnContainers
 
 ### References:
-https://www.springboottutorial.com/introduction-to-auto-scaling-or-dynamic-scaling-in-cloud
-https://courses.in28minutes.com/p/deploy-spring-microservices-to-aws
+* https://www.pluralsight.com/courses/microservices-fundamentals
+* https://www.springboottutorial.com/introduction-to-auto-scaling-or-dynamic-scaling-in-cloud
+* https://courses.in28minutes.com/p/deploy-spring-microservices-to-aws
